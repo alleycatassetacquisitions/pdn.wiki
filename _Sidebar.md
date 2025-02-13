@@ -11,4 +11,3 @@
 - [8. Serial Communication](https://github.com/alleycatassetacquisitions/pdn/wiki/8.-Serial-Communication)
 - [9. ESP-NOW Communication](https://github.com/alleycatassetacquisitions/pdn/wiki/9.-ESP-NOW-Communication)
 - [10. Configuration Header](https://github.com/alleycatassetacquisitions/pdn/wiki/10.-Configuration-Header)
-- [11. Unit Testing](https://github.com/alleycatassetacquisitions/pdn/wiki/11.-Unit-Testing)
