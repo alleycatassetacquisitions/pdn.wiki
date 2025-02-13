@@ -1,6 +1,6 @@
 # Portable Data Node (PDN) Project Wiki - WIP
 
-- [Portable Data Node (PDN) Project Wiki](https://github.com/alleycatassetacquisitions/pdn/wiki/0.-Portable-Data-Node-(PDN)-Project-Wiki-%E2%80%90-WIP)
+- [0. Portable Data Node (PDN) Project Wiki](https://github.com/alleycatassetacquisitions/pdn/wiki/0.-Portable-Data-Node-(PDN)-Project-Wiki-%E2%80%90-WIP)
 - [1. Overview](https://github.com/alleycatassetacquisitions/pdn/wiki/1.-Overview)
 - [2. State Machine](https://github.com/alleycatassetacquisitions/pdn/wiki/2.-State-Machine)
 - [3. Handshake](https://github.com/alleycatassetacquisitions/pdn/wiki/3.-Handshake)
